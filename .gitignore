@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+
+# Results (large files)
+results/
+faiss_index*
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
